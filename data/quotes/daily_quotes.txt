@@ -2321,3 +2321,4 @@
 [2026-12-03 18:23:01] The only way to learn a new programming language is by writing programs in it. - Dennis Ritchie
 [2026-12-03 19:28:31] Code never lies, comments sometimes do. - Ron Jeffries
 [2026-12-03 21:40:22] Make it work, make it right, make it fast. - Kent Beck
+[2026-12-04 04:40:18] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
