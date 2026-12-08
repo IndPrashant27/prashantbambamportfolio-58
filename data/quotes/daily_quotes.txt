@@ -2344,3 +2344,4 @@
 [2026-12-07 08:06:29] Good code is its own best documentation. - Steve McConnell
 [2026-12-07 19:05:05] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
 [2026-12-07 23:54:45] Programming isn't about what you know; it's about what you can figure out. - Chris Pine
+[2026-12-08 05:19:00] The best error message is the one that never shows up. - Thomas Fuchs
