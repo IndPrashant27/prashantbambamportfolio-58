@@ -2396,3 +2396,4 @@
 [2026-12-16 23:58:35] The most damaging phrase in the language is 'We've always done it this way!' - Grace Hopper
 [2026-12-17 05:50:08] The only constant in the technology industry is change. - Marc Benioff
 [2026-12-17 16:45:06] The only way to learn a new programming language is by writing programs in it. - Dennis Ritchie
+[2026-12-17 21:59:03] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
