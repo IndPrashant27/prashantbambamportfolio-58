@@ -2475,3 +2475,4 @@
 [2027-01-01 02:59:56] The most damaging phrase in the language is 'We've always done it this way!' - Grace Hopper
 [2027-01-01 06:51:19] The only way to learn a new programming language is by writing programs in it. - Dennis Ritchie
 [2027-01-01 11:37:25] Programming isn't about what you know; it's about what you can figure out. - Chris Pine
+[2027-01-01 14:52:04] The best error message is the one that never shows up. - Thomas Fuchs
