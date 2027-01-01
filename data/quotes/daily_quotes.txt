@@ -2477,3 +2477,4 @@
 [2027-01-01 11:37:25] Programming isn't about what you know; it's about what you can figure out. - Chris Pine
 [2027-01-01 14:52:04] The best error message is the one that never shows up. - Thomas Fuchs
 [2027-01-01 16:56:13] Any fool can write code that a computer can understand. Good programmers write code that humans can understand. - Martin Fowler
+[2027-01-01 18:21:40] It's not a bug – it's an undocumented feature. - Anonymous
